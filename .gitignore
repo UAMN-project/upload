@@ -1,0 +1,70 @@
+# 环境变量（含 API 密钥，绝对不能上传）
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+
+# 虚拟环境
+venv/
+env/
+.venv/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 实验输出数据（体积大，含模拟对话原始数据）
+output/turns.jsonl
+output/daily_summary.jsonl
+output/profiles.json
+output/progress.json
+output/analysis_report.json
+output/*.csv
+output/*.docx
+output/figures/*.pdf
+output/figures/*.png
+output/figures/*.svg
+
+# 保留 output 目录结构但忽略内容
+!output/.gitkeep
+!output/figures/.gitkeep
+
+# 论文草稿（个人写作过程文件）
+output/humanized_v1.md
+output/review_psych_v1.md
+output/revision_matrix.md
+output/manuscript_full*.md
+output/manuscripy_gpt.md
+output/manuscript_gpt_phy.md
+output/分析报告.md
+output/分析报告.docx
+output/manuscript_final.docx
+output/~$*
+
+# 日志
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
